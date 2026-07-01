@@ -118,21 +118,6 @@ This dashboard enables users to:
 * Track drug approvals and estimated market potential.
 * Support strategic, data-driven decision-making.
 
----
-
-## 📷 Dashboard Preview
-
-```
-Dashboard Images/
-├── Financial Dashboard.png
-├── Funding Dashboard Report.png
-├── Clinical Trial Dashboard Report.png
-├── Disease Burden Dashboard Report.png
-└── Drug Approval Approval Dashboard Report.png
-```
-
----
-
 ## 👨‍💻 Author
 
 **Md Saleh**
